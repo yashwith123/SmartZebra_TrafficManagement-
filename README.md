@@ -22,10 +22,10 @@ This project is an AI-based smart zebra crossing system for real-time pedestrian
 ## Project Images
 
 ### Model Image 1
-![Model1](images/image1.jpg)
+![Model1](images/image1.jpeg)
 
 ### Model Image 2
 ![Model2](images/image2.jpeg)
 
 ### Model Image 3
-![Model3](images/iamge3.jpeg)rtZebra_TrafficManagement-
+![Model3](images/image3.jpeg)rtZebra_TrafficManagement-
